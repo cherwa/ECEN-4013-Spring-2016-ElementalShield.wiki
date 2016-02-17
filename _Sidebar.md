@@ -2,7 +2,7 @@
 
 #Documentation
 
-Gantt Chart                
+[Gantt Chart](https://cloud.githubusercontent.com/assets/9794251/13125970/f7b5b926-d58d-11e5-9b6c-969d49da1f06.jpg)                 
 Previous Block Diagrams               
 
 #Research
