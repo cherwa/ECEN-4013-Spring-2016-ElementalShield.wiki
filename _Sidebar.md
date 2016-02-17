@@ -18,6 +18,6 @@ Team Members:
 
 #Prototyping
 
-#Implementation 1
+#Integration 1
 
-#Implementation 2
+#Integration 2
