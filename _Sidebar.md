@@ -6,8 +6,9 @@
 Previous Block Diagrams                 
 [Project Requirements](http://ecen4013.okstate.edu/docs/project2/sp2016/ElementalShield.pdf)               
 
-#Research by Team Member
+#Research
 
+Team Members:
 [Jennifer Campbell](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)    
 [Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Stuart-Husted)     
 [Raymond Anderson](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Raymond-Anderson)    
