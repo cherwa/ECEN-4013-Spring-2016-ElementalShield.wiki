@@ -1,8 +1,8 @@
 Research
 
 [Jennifer Campbell](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
-[Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
-[Raymond Anderson](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
-[Adam Josserand](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
-[Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
-[Miguel Pabon](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)
+[Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Stuart-Husted)
+[Raymond Anderson](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Raymond-Anderson)
+[Adam Josserand](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Adam-Josserand)
+[Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Joseph-Knight)
+[Miguel Pabon](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Miguel-Pabon)
