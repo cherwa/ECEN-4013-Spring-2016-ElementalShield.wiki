@@ -1,11 +1,11 @@
-##Home
+##Arcane Testudo
 
 #Documentation
 
 [Gantt Chart](https://cloud.githubusercontent.com/assets/9794251/13125970/f7b5b926-d58d-11e5-9b6c-969d49da1f06.jpg)                 
 Previous Block Diagrams               
 
-#Research
+#Research by Team Member
 
 [Jennifer Campbell](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Jennifer-Campbell)    
 [Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Stuart-Husted)     
