@@ -1,7 +1,5 @@
-___
----
-***
-## Arcane Testudo
+
+<p align="center">## Arcane Testudo
  Elemental Shield of Might and Magic
 
 In the MAGE environment a good offense is a good defense. The elemental shield has the ability to
