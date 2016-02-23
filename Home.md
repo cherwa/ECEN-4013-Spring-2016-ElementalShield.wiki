@@ -1,8 +1,8 @@
 
-<p align="center">![](http://cdn2.bigcommerce.com/n-zfvgw8/vqyrn/products/5363/images/5821/ROM110__29741.1408909268.1280.1280.jpg?c=2)
+
 <p align="center">  **Arcane Testudo**  
  **Elemental Shield of Might and Magic**
-
+<p align="center">![](http://cdn2.bigcommerce.com/n-zfvgw8/vqyrn/products/5363/images/5821/ROM110__29741.1408909268.1280.1280.jpg?c=2)
 In the MAGE environment a good offense is a good defense. The elemental shield has the ability to
 absorb magical attacks for a short period and release the energy back at the opponent. The shield also
 holds the ability to change magical attacks into healing energy to aid allies in battle. This iteration of the
