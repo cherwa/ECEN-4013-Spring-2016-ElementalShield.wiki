@@ -139,27 +139,25 @@ My second choice is a larger TFT screen. The size and driver makes it a more exp
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/DisplayCompare.JPG)
 
  
-**Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket  **
+**Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket**
 
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/2.8TFT.JPG)
              
 
 
-Voltage:		3-5 V   
-Amperage: 		230 mA  
-Dimensions:		43.2 X 57.6 mm X 7.9 mm  
-Pixels:			240 X 320  
-Weight:			40 g (1.4 oz.)  
-Cost:  			$29.95 https://www.adafruit.com/products/1770  
-UPDATE: As of 02/23, this product is out of stock. A similar product is available that adds a 				capacitive touch screen at $39.95 https://www.adafruit.com/products/2090  
-Communication	:	SPI   
-Notes: 			MicroSD socket  
-			172k RAM Buffering  
-			Adafruit Resources   
-Datasheet: 		https://www.adafruit.com/datasheets/MI0283QT-11%20V1.1.PDF  
+*Voltage:*		3-5 V   
+*Amperage:* 		230 mA  
+*Dimensions:*		43.2 X 57.6 mm X 7.9 mm  
+*Pixels:*			240 X 320  
+*Weight:*			40 g (1.4 oz.)  
+*Cost:*  			$29.95 https://www.adafruit.com/products/1770  
+*UPDATE:* As of 02/23, this product is out of stock. A similar product is available that adds a 				capacitive touch screen at $39.95 https://www.adafruit.com/products/2090  
+*Communication:*	SPI   
+*Notes:* 			MicroSD socket, 172k RAM Buffering, Adafruit Resources   
+*Datasheet:* 		https://www.adafruit.com/datasheets/MI0283QT-11%20V1.1.PDF  
 			https://www.adafruit.com/datasheets/ILI9341.pdf  
-Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscreen-breakout-v2  
+*Helpful Links:*		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscreen-breakout-v2  
 			https://github.com/adafruit/Adafruit_ILI9341  
 			https://en.wikipedia.org/wiki/Thin-film-transistor_liquid-crystal_display  
 
@@ -169,7 +167,7 @@ Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscree
 
 
 
-****Option 2: 5.0" 40-pin 800x480 TFT Display & Driver (RA8875)
+**Option 2: 5.0" 40-pin 800x480 TFT Display & Driver (RA8875)**
 
                    
  ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/5TFT.JPG)  
@@ -181,38 +179,36 @@ Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscree
 
            
 
-Voltage:		3.3 V  
-Amperage:		150 mA	  	
-Dimensions:		110 X 67 mm  
-Pixels:			800 X 400  
-Weight:			61g (2.2 oz.)  
-Cost:  			$29.95 Display https://www.adafruit.com/products/1680  
+*Voltage:*		3.3 V  
+*Amperage:*		150 mA	  	
+*Dimensions:*		110 X 67 mm  
+*Pixels:*			800 X 400  
+*Weight:*			61g (2.2 oz.)  
+*Cost:*  			$29.95 Display https://www.adafruit.com/products/1680  
 			$34.95 Driver https://www.adafruit.com/products/1590  
-Communication	:	SPI  
-Notes: 			768k RAM buffer  
-			Adafruit Resources  
-Datasheet: 		https://www.adafruit.com/datasheets/KD50G21-40NT-A1.pdf  
+*Communication:*	SPI  
+*Notes:* 		768k RAM buffer, Adafruit Resources  
+*Datasheet:* 		https://www.adafruit.com/datasheets/KD50G21-40NT-A1.pdf  
 			https://www.adafruit.com/datasheets/RA8875_DS_V19_Eng.pdf  
 			https://www.adafruit.com/datasheets/ra8875%20app%20note.pdf  
-Helpful Links:		http://microchip.wikidot.com/harmony:plib-spi          
+*Helpful Links:*	http://microchip.wikidot.com/harmony:plib-spi          
 https://github.com/adafruit/Adafruit_RA8875  
 https://forums.adafruit.com/viewtopic.php?f=22&t=53779     
 https://forums.adafruit.com/viewtopic.php?f=19&t=48494  
 
 **Option 3: 7-Segment Display w/I2C Break Out Board (HT16K33 driver)**
        
-Voltage:		5 V  
-Amperage:		102 mA	  	
-Dimensions:		27 X 50 mm  
-Height: 	0.56”  
-Weight:			14 g (.5 oz.)  
-Cost:  			$11.95  
-Communication	:	400 KHz I2C  
-Notes: 			Limited Display  
-			Available I2C addresses: 0x70-0x77  
-Datasheet: 		https://www.adafruit.com/datasheets/812datasheet.pdf  
+*Voltage:*		5 V  
+*Amperage:*		102 mA	  	
+*Dimensions:*		27 X 50 mm  
+*Height:* 	0.56”  
+*Weight:*			14 g (.5 oz.)  
+*Cost:*  			$11.95  
+*Communication:*		400 KHz I2C  
+*Notes:* 			Limited Display, Available I2C addresses: 0x70-0x77  
+*Datasheet:* 		https://www.adafruit.com/datasheets/812datasheet.pdf  
 			https://www.adafruit.com/datasheets/ht16K33v110.pdf  
-Helpful Links:		https://learn.adafruit.com/adafruit-led-backpack/  
+*Helpful Links:*		https://learn.adafruit.com/adafruit-led-backpack/  
 
 
 
@@ -271,7 +267,7 @@ Source: Dotstar Data Sheet: https://www.adafruit.com/datasheets/APA102.pdf
 
 Note: The data of D1 is send by MCU, and D2, D3, D4 through pixel internal reshaping amplification to transmit.   
 
-Composition of 24 bit data:   
+*Composition of 24 bit data:*   
 G7	G6	G5	G4	G3	G2	G1	G0	R7	R6	R5	R4	R3	R2	R1	R0	B7	B6	B5	B4	B3	B2	B1	B0
 
 Follow the order of GRB to send data and the high bit sent at first.  
@@ -280,28 +276,29 @@ Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf
 **Light Reactions**  
 
  
-Damage:  
-•	Damage: Red
-•	Fire: Red/Orange
-•	Water: Blue
-•	Thunder: Yellow(Flickering)
-•	Poison: Green
-•	Ghost: White/Purple
-•	Psychic: Purple/Pink
-•	Super Attack: Red/Yellow/Orange
+*Damage:*  
+•	Damage: Red  
+•	Fire: Red/Orange  
+•	Water: Blue  
+•	Thunder: Yellow(Flickering)  
+•	Poison: Green  
+•	Ghost: White/Purple  
+•	Psychic: Purple/Pink  
+•	Super Attack: Red/Yellow/Orange  
 
+   
+*Stun:*  
+•	Stun: Yellow  
+•	Ice: Light Blue  
+•	Rock: Dark Orange/Brown  
+•	Shadow: Dark Blue 
+   
+*Healing:*  
+•	Heal: Blue/White  
+•	Wind : Yellow/White  
+•	Light: Rainbow  
  
-Stun:
-•	Stun: Yellow
-•	Ice: Light Blue
-•	Rock: Dark Orange/Brown
-•	Shadow: Dark Blue
-Healing:
-•	Heal: Blue/White
-•	Wind : Yellow/White
-•	Light: Rainbow
- 
-
+  
 
 Helpful Links
 http://www.circuitvalley.com/2011/08/microchip-spi-basics-tutorial-for-pic18.html
