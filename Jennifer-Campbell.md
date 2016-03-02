@@ -76,7 +76,7 @@ Datasheet:		 http://www.mouser.com/ds/2/405/sn74ahct125-405651.pdf
 
 Option 2: Addressable RGB LEDs (WS2812) (NeoPixels) 
 
-
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeoPixels.JPG)
 
                                  
 
