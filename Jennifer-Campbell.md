@@ -34,23 +34,17 @@ A display screen will also be mounted on the shield facing the holder. It will d
 The LEDs I found to be most ideal for the shield project are the Dotstar RGB LEDs available from Adafruit. They are individually addressable, continually cycle through light patterns after talking to the MCU, and use a 2-wire protocol that saves pins and is less sensitive to timing errors. Although they pull a large amount of current, our power block was able to compensate. By using 30 LEDs and fiber optic filament to extend the light to the edges of the shield, we are able to stay under 2A. Adafruit’s wide database of reference materials will also assist when prototyping.
 
 Several alternatives were considered for the LED display. Neopixels are another Adafruit product and have even more resources available. They are only slightly cheaper than Dotstars and are more timing-sensitive. The one-pin protocol is more error prone than the SPI of Dotstars because it requires a very specific clock frequency. When we were hoping to use only the I2C communication protocol, the blinkM’s were one of the few I2C RGB drivers I could find. They are too expensive for the project, however, at $12.95 per LED. Using nonaddressable regular RGB LEDs would result in a less extravagant display.
+
 Option	1.	Dotstar LEDs	2.	Neo Pixels	3.	Blink M	4.	RGB LEDs 
 W/ Driver
+
 Cost	$19.95/30 LEDS	$16.95/30 LEDs	$12.95 each	$12.95/25 LEDs
 $14.95 Driver(8 LEDs)
+
 Communication
 Protocol	“Soft” SPI	1-wire NRZ	400 kHz I2C	SPI
-Fanciness	
-
-
-
 
 Voltage/Current	5 V/1.8 A	5 V/1.8 A	3.6 V/ 60mA each	3-5 V/160 mA (8 LEDs)
-Availability of
- References	
-
-
-
 
 Refresh Rate	19.2 kHz	400 Hz	5 V/102mA	----
   
@@ -58,7 +52,7 @@ Refresh Rate	19.2 kHz	400 Hz	5 V/102mA	----
 Option 1: “Dotstar” LEDS (APA102C) 
 PIC registers are for example only and 74AHCT125 is only necessary if operating off 3.3 V logic. 
      
-      
+ ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
                              
 
 Voltage:		5 V supply and logic
