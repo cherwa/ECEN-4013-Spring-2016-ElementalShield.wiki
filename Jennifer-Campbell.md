@@ -38,7 +38,7 @@ Several alternatives were considered for the LED display. Neopixels are another 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/LEDcompare.JPG)
   
 
-**Option 1: “Dotstar” LEDS (APA102C) **
+**Option 1: “Dotstar” LEDS (APA102C)**
 PIC registers are for example only and 74AHCT125 is only necessary if operating off 3.3 V logic. 
      
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
