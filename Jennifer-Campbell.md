@@ -38,32 +38,27 @@ Several alternatives were considered for the LED display. Neopixels are another 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/LEDcompare.JPG)
   
 
-**Option 1: “Dotstar” LEDS (APA102C)**
+**Option 1: “Dotstar” LEDS (APA102C)**  
 PIC registers are for example only and 74AHCT125 is only necessary if operating off 3.3 V logic. 
      
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
                              
 
-Voltage:		5 V supply and logic  
-Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
-Cost:  			$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237  
-			$4.50 for 10 individual LEDs (+$4.95/10 optional PCBs)   
-Communication:	        2-wire SPI (“soft” SPI)  
-Notes: 			Requires 3 bytes ROM/pixel  
-			Continuous PWM in each LED-chip  
-			19.2 KHz refresh rate  
-			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs  
-			Adafruit Resources  
-Datasheet: 		https://www.adafruit.com/datasheets/APA102.pdf  
-Helpful Link:		https://learn.adafruit.com/adafruit-dotstar-leds  
+*Voltage:*		5 V supply and logic  
+*Amperage:*		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
+*Cost:* 		$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237, $4.50 for 10 individual LEDs (+$4.95/10 optional PCBs)   
+*Communication:*  2-wire SPI (“soft” SPI)  
+*Notes:* 		Requires 3 bytes ROM/pixel, Continuous PWM in each LED-chip, 19.2 KHz refresh rate, Large capacitor recommended (1000 uF) on supply voltage to protect LEDs , Adafruit Resources  
+*Datasheet:* 		https://www.adafruit.com/datasheets/APA102.pdf  
+*Helpful Link:*		https://learn.adafruit.com/adafruit-dotstar-leds  
 
-**3.3 to 5 V logic shifter (74AHCT125)**
-Cost: 			$0.39 ($0.51 SMD) http://www.mouser.com/Search/Refine.aspx?Keyword=74AHCT125
-Datasheet:		 http://www.mouser.com/ds/2/405/sn74ahct125-405651.pdf
+**3.3 to 5 V logic shifter (74AHCT125)**  
+*Cost:* 			$0.39 ($0.51 SMD) http://www.mouser.com/Search/Refine.aspx?Keyword=74AHCT125  
+*Datasheet:*		 http://www.mouser.com/ds/2/405/sn74ahct125-405651.pdf
 
 							
 
-**Option 2: Addressable RGB LEDs (WS2812) (NeoPixels) **
+**Option 2: Addressable RGB LEDs (WS2812) (NeoPixels)**
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeoPixels.JPG)
 
@@ -71,68 +66,66 @@ Datasheet:		 http://www.mouser.com/ds/2/405/sn74ahct125-405651.pdf
 
       
                                              
-Voltage:		5 -7 V  
-Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
-Cost:  			$16.95 for 30 LED strip/meter https://www.adafruit.com/products/1376  
+*Voltage:*		5 -7 V  
+*Amperage:* 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
+*Cost:*  			$16.95 for 30 LED strip/meter https://www.adafruit.com/products/1376,
 			$2.95 for 5 indiv.  through-hole LEDs ($4.50 for 10 SMD w/optional $2.95 PCB)  
-Communication	:	1-wire NRZ protocol  
-Notes: 			Time sensitive, will not work with processors slower than 8MHz  
-			Low refresh rate (400 Hz)  
-			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs  
-			220 to 470 Ω resistor recommended on data pin  
-			Most libraries and resources only cater to Arduino  
+*Communication:*	1-wire NRZ protocol  
+*Notes:* 		Time sensitive, will not work with processors slower than 8MHz,
+			Low refresh rate (400 Hz),
+			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs,
+			220 to 470 Ω resistor recommended on data pin,
+			Most libraries and resources only cater to Arduino,
 			Sparkfun and Adafruit Resources   
-Datasheet: 		https://www.adafruit.com/datasheets/WS2812.pdf  
-Helpful Links:		https://learn.adafruit.com/adafruit-neopixel-uberguide  
+*Datasheet:* 		https://www.adafruit.com/datasheets/WS2812.pdf  
+*Helpful Links:*		https://learn.adafruit.com/adafruit-neopixel-uberguide  
 			http://www.instructables.com/id/Demystifying-4-pin-addressable-RGB-LEDS/?ALLSTEPS  
 			https://learn.sparkfun.com/tutorials/ws2812-breakout-hookup-guide/all  
 
 
 
   
-**Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)  **
+**Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)**
 
-Voltage:		3.6-5 V  
-Amperage: 		60 mA  
-Cost:  			$12.95 each  https://www.sparkfun.com/products/8579  
-Communication	:	I2C  
-Notes: 			Create and save a light script or use 18 preprogrammed scripts  
-Datasheet: 		http://thingm.com/fileadmin/thingm/downloads/BlinkM_datasheet.pdf  
-Helpful Link:		http://thingm.com//products/blinkm/  
+*Voltage:*		3.6-5 V  
+*Amperage:* 		60 mA  
+*Cost:*			$12.95 each  https://www.sparkfun.com/products/8579  
+*Communication:*	I2C  
+*Notes:*		Create and save a light script or use 18 preprogrammed scripts  
+*Datasheet:*		http://thingm.com/fileadmin/thingm/downloads/BlinkM_datasheet.pdf  
+*Helpful Link:*		http://thingm.com//products/blinkm/  
 	
 
-**Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A) ** 
+**Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A)** 
 
-Voltage:		1.9-3.4 V  
-Amperage: 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current  
-Cost:  			$12.50 for 25 LEDs   
-Communication	:	PWM  
-Notes: 			Non-addressable, have to light up all at the same time and the same color  
+*Voltage:*		1.9-3.4 V  
+*Amperage:* 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current  
+*Cost:*  			$12.50 for 25 LEDs   
+*Communication:*	PWM  
+*Notes:* 			Non-addressable, have to light up all at the same time and the same color  
 			Would require a pin and resistor for each LED leg	  		
-Datasheet:		https://www.adafruit.com/datasheets/FD-5WSRGB-A.pdf  
+*Datasheet:*		https://www.adafruit.com/datasheets/FD-5WSRGB-A.pdf  
     
-Helpful Links:	  
+*Helpful Links:*	  
 	http://www.instructables.com/id/Demystifying-4-pin-RGB-LEDS-Radio-Shack-276-0028/?ALLSTEPS  
 	https://learn.adafruit.com/rgb-led-strips  
 	https://learn.adafruit.com/all-about-leds  
 	https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=1.243914572.859611763.1453842146  
   	
 **Option 4b: W/Use of an LED Driver (TLC5947): **   
-Voltage:		3-5 V logic, 5 V Supply  
-Cost:  			$14.95 https://www.adafruit.com/products/1429  
-Communication	:	SPI  
-Notes: 			8 Different RGB PWM channels   
-Datasheet:		http://www.ti.com/lit/ds/symlink/tlc5947.pdf  
+*Voltage:*		3-5 V logic, 5 V Supply  
+*Cost:*  			$14.95 https://www.adafruit.com/products/1429  
+*Communication:*	SPI  
+*Notes:* 			8 Different RGB PWM channels   
+*Datasheet:*		http://www.ti.com/lit/ds/symlink/tlc5947.pdf  
 
 **Optional Addition of Fiber Optic Filament: **   
-Cost: 			End Glow:	$2.75/100 ft. of .5 mm  
-					$9.95/100 ft. of 1 mm  
-					$18.95/100 ft. of 2mm   
-			Side Glow:	$0.99/ft. of 2mm   
-http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE  
+*Cost:* 	  		
+End Glow:	$2.75/100 ft. of .5 mm, $9.95/100 ft. of 1 mm, $18.95/100 ft. of 2mm     
+Side Glow:	$0.99/ft. of 2mm, http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE  
   
-3-d Printed Example of Snap-on Fiber Holder	http://www.thingiverse.com/thing:690190  
-Helpful link:	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/  
+Helpful links:	http://www.thingiverse.com/thing:690190,
+	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/  
 
   
 ##Display Screen and Driver  
