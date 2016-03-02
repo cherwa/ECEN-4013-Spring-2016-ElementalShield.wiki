@@ -96,7 +96,7 @@ PIC registers are for example only and 74AHCT125 is only necessary if operating 
 *Helpful Link:*		http://thingm.com//products/blinkm/  
 	
 
-**Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A)** 
+**Option 4a: Non-addressable RGB LEDs (Common Anode,  FD-5WSRGB-A)** 
 
 *Voltage:*		1.9-3.4 V  
 *Amperage:* 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current  
@@ -112,14 +112,14 @@ PIC registers are for example only and 74AHCT125 is only necessary if operating 
 	https://learn.adafruit.com/all-about-leds  
 	https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=1.243914572.859611763.1453842146  
   	
-**Option 4b: W/Use of an LED Driver (TLC5947): **   
+**Option 4b: W/Use of an LED Driver (TLC5947):**   
 *Voltage:*		3-5 V logic, 5 V Supply  
 *Cost:*  			$14.95 https://www.adafruit.com/products/1429  
 *Communication:*	SPI  
 *Notes:* 			8 Different RGB PWM channels   
 *Datasheet:*		http://www.ti.com/lit/ds/symlink/tlc5947.pdf  
 
-**Optional Addition of Fiber Optic Filament: **   
+**Optional Addition of Fiber Optic Filament:**   
 *Cost:* 	  		
 End Glow:	$2.75/100 ft. of .5 mm, $9.95/100 ft. of 1 mm, $18.95/100 ft. of 2mm     
 Side Glow:	$0.99/ft. of 2mm, http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE  
