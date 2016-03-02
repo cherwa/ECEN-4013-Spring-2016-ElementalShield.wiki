@@ -90,7 +90,7 @@ Helpful Links:		https://learn.adafruit.com/adafruit-neopixel-uberguide
 
 
 
-Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)
+Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)  
 
 Voltage:		3.6-5 V
 Amperage: 		60 mA
@@ -101,7 +101,8 @@ Datasheet: 		http://thingm.com/fileadmin/thingm/downloads/BlinkM_datasheet.pdf
 Helpful Link:		http://thingm.com//products/blinkm/
 	
 
-Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A)
+Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A)  
+
 Voltage:		1.9-3.4 V
 Amperage: 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current
 Cost:  			$12.50 for 25 LEDs 
@@ -109,25 +110,27 @@ Communication	:	PWM
 Notes: 			Non-addressable, have to light up all at the same time and the same color
 			Would require a pin and resistor for each LED leg			
 Datasheet:		https://www.adafruit.com/datasheets/FD-5WSRGB-A.pdf
+  
 Helpful Links:	
 	http://www.instructables.com/id/Demystifying-4-pin-RGB-LEDS-Radio-Shack-276-0028/?ALLSTEPS
 	https://learn.adafruit.com/rgb-led-strips
 	https://learn.adafruit.com/all-about-leds
 	https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=1.243914572.859611763.1453842146
 	
-Option 4b: W/Use of an LED Driver (TLC5947):
+Option 4b: W/Use of an LED Driver (TLC5947):  
 Voltage:		3-5 V logic, 5 V Supply
 Cost:  			$14.95 https://www.adafruit.com/products/1429
 Communication	:	SPI
 Notes: 			8 Different RGB PWM channels 
 Datasheet:		http://www.ti.com/lit/ds/symlink/tlc5947.pdf
 
-Optional Addition of Fiber Optic Filament:
+Optional Addition of Fiber Optic Filament:  
 Cost: 			End Glow:	$2.75/100 ft. of .5 mm
 					$9.95/100 ft. of 1 mm
 					$18.95/100 ft. of 2mm 
 			Side Glow:	$0.99/ft. of 2mm 
 http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE
+  
 3-d Printed Example of Snap-on Fiber Holder	http://www.thingiverse.com/thing:690190
 Helpful link:	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/
 
@@ -143,10 +146,10 @@ My second choice is a larger TFT screen. The size and driver makes it a more exp
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/DisplayCompare.JPG)
 
  
-Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket
+****Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket  
 
 
-
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/2.8TFT.JPG)
              
 
 
@@ -173,10 +176,10 @@ Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscree
 
 
 
-Option 2: 5.0" 40-pin 800x480 TFT Display & Driver (RA8875)
+****Option 2: 5.0" 40-pin 800x480 TFT Display & Driver (RA8875)
 
                    
-                         
+ ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/5TFT.JPG)  
          
                                       
 
@@ -201,7 +204,7 @@ Datasheet: 		https://www.adafruit.com/datasheets/KD50G21-40NT-A1.pdf
 Helpful Links:		http://microchip.wikidot.com/harmony:plib-spi        https://github.com/adafruit/Adafruit_RA8875
 https://forums.adafruit.com/viewtopic.php?f=22&t=53779         https://forums.adafruit.com/viewtopic.php?f=19&t=48494
 
-Option 3: 7-Segment Display w/I2C Break Out Board (HT16K33 driver)
+****Option 3: 7-Segment Display w/I2C Break Out Board (HT16K33 driver)
        
 Voltage:		5 V
 Amperage:		102 mA		
@@ -219,30 +222,30 @@ Helpful Links:		https://learn.adafruit.com/adafruit-led-backpack/
 
 
  
-Logic
+##Logic
 
-SPI Flow Chart
+****SPI Flow Chart
 	
-        
+  ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/SPI.FLow.JPG)     
 
 
 
      
 
-  Initialize SPI- set data and clock pins to output, begin clock 
+ 1. Initialize SPI- set data and clock pins to output, begin clock 
 	
 
 		    
                         
 
-The Dotstar LEDs have a specific protocol that is listed on the following page. Each of the display screens utilize libraries with high level commands that allow quick and easy image setting without having to address each individual pixel.
+2. The Dotstar LEDs have a specific protocol that is listed on the following page. Each of the display screens utilize libraries with high level commands that allow quick and easy image setting without having to address each individual pixel.
 
 
 
 
 
 
-Terminate SPI- stop clock, set data and clock pins to input
+3. Terminate SPI- stop clock, set data and clock pins to input
 
 
 
@@ -259,15 +262,18 @@ Functions available to the MCU:
 •	powerOn function to initialize the LEDs and LCD screen
 •	death function to respond when the player is out of lives
 •	reset  function to zero out the stack of hits 
-Dotstar SPI
+  
+****Dotstar SPI
 
- 
+![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotstarProtocol.JPG)
 
 Global bit: 5-bit brightness setting. 10000 (16/31) is half the original PWM settings/ half the driving current.
 Source: Dotstar Data Sheet: https://www.adafruit.com/datasheets/APA102.pdf
 
-Neopixel Protocol
- 
+****Neopixel Protocol
+
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeopixelProtocol.JPG )
+
 Note: The data of D1 is send by MCU, and D2, D3, D4 through pixel internal reshaping amplification to transmit. 
 
 Composition of 24 bit data: 
@@ -307,5 +313,3 @@ http://www.circuitvalley.com/2011/08/microchip-spi-basics-tutorial-for-pic18.htm
 https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
 https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi
 http://ww1.microchip.com/downloads/en/devicedoc/spi.pdf
-
-
