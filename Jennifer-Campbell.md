@@ -1,4 +1,4 @@
-Visual Display Research
+##Visual Display Research
 
 
 
@@ -26,13 +26,8 @@ LEDs on the surface of the shield will react when a hit, heal, stun, or reflecti
 
 A display screen will also be mounted on the shield facing the holder. It will display the hits by number and type and the thirty second timer.
 
-Table of Contents: 
 
-LEDs			Page 2
-Display Screen	Page 6
-Logic			Page 10
- 
-LEDS
+##LEDS
 
  
 
