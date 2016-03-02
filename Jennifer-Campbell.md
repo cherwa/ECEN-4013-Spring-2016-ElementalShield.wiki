@@ -38,32 +38,32 @@ Several alternatives were considered for the LED display. Neopixels are another 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/LEDcompare.JPG)
   
 
-Option 1: “Dotstar” LEDS (APA102C) 
+**Option 1: “Dotstar” LEDS (APA102C) **
 PIC registers are for example only and 74AHCT125 is only necessary if operating off 3.3 V logic. 
      
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
                              
 
-Voltage:		5 V supply and logic
-Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current
-Cost:  			$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237
-				$4.50 for 10 individual LEDs (+$4.95/10 optional PCBs) 
-Communication	:	2-wire SPI (“soft” SPI)
-Notes: 			Requires 3 bytes ROM/pixel
-			Continuous PWM in each LED-chip
-			19.2 KHz refresh rate
-			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs
-			Adafruit Resources
-Datasheet: 		https://www.adafruit.com/datasheets/APA102.pdf
-Helpful Link:		https://learn.adafruit.com/adafruit-dotstar-leds
+Voltage:		5 V supply and logic  
+Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
+Cost:  			$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237  
+			$4.50 for 10 individual LEDs (+$4.95/10 optional PCBs)   
+Communication:	        2-wire SPI (“soft” SPI)  
+Notes: 			Requires 3 bytes ROM/pixel  
+			Continuous PWM in each LED-chip  
+			19.2 KHz refresh rate  
+			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs  
+			Adafruit Resources  
+Datasheet: 		https://www.adafruit.com/datasheets/APA102.pdf  
+Helpful Link:		https://learn.adafruit.com/adafruit-dotstar-leds  
 
-3.3 to 5 V logic shifter (74AHCT125)
+**3.3 to 5 V logic shifter (74AHCT125)**
 Cost: 			$0.39 ($0.51 SMD) http://www.mouser.com/Search/Refine.aspx?Keyword=74AHCT125
 Datasheet:		 http://www.mouser.com/ds/2/405/sn74ahct125-405651.pdf
 
 							
 
-Option 2: Addressable RGB LEDs (WS2812) (NeoPixels) 
+**Option 2: Addressable RGB LEDs (WS2812) (NeoPixels) **
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeoPixels.JPG)
 
@@ -71,71 +71,71 @@ Option 2: Addressable RGB LEDs (WS2812) (NeoPixels)
 
       
                                              
-Voltage:		5 -7 V
-Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current
-Cost:  			$16.95 for 30 LED strip/meter https://www.adafruit.com/products/1376
-			$2.95 for 5 indiv.  through-hole LEDs ($4.50 for 10 SMD w/optional $2.95 PCB)
-Communication	:	1-wire NRZ protocol
-Notes: 			Time sensitive, will not work with processors slower than 8MHz
-			Low refresh rate (400 Hz)
-			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs
-			220 to 470 Ω resistor recommended on data pin
-			Most libraries and resources only cater to Arduino
-			Sparkfun and Adafruit Resources 
-Datasheet: 		https://www.adafruit.com/datasheets/WS2812.pdf
-Helpful Links:		https://learn.adafruit.com/adafruit-neopixel-uberguide
-			http://www.instructables.com/id/Demystifying-4-pin-addressable-RGB-	LEDS/?ALLSTEPS
-			https://learn.sparkfun.com/tutorials/ws2812-breakout-hookup-guide/all
+Voltage:		5 -7 V  
+Amperage: 		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
+Cost:  			$16.95 for 30 LED strip/meter https://www.adafruit.com/products/1376  
+			$2.95 for 5 indiv.  through-hole LEDs ($4.50 for 10 SMD w/optional $2.95 PCB)  
+Communication	:	1-wire NRZ protocol  
+Notes: 			Time sensitive, will not work with processors slower than 8MHz  
+			Low refresh rate (400 Hz)  
+			Large capacitor recommended (1000 uF) on supply voltage to protect LEDs  
+			220 to 470 Ω resistor recommended on data pin  
+			Most libraries and resources only cater to Arduino  
+			Sparkfun and Adafruit Resources   
+Datasheet: 		https://www.adafruit.com/datasheets/WS2812.pdf  
+Helpful Links:		https://learn.adafruit.com/adafruit-neopixel-uberguide  
+			http://www.instructables.com/id/Demystifying-4-pin-addressable-RGB-LEDS/?ALLSTEPS  
+			https://learn.sparkfun.com/tutorials/ws2812-breakout-hookup-guide/all  
 
 
 
+  
+**Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)  **
 
-Option 3: Blink M: I2C Controlled RGB LED(COM-08579 ROHS)  
-
-Voltage:		3.6-5 V
-Amperage: 		60 mA
-Cost:  			$12.95 each  https://www.sparkfun.com/products/8579
-Communication	:	I2C
-Notes: 			Create and save a light script or use 18 preprogrammed scripts
-Datasheet: 		http://thingm.com/fileadmin/thingm/downloads/BlinkM_datasheet.pdf
-Helpful Link:		http://thingm.com//products/blinkm/
+Voltage:		3.6-5 V  
+Amperage: 		60 mA  
+Cost:  			$12.95 each  https://www.sparkfun.com/products/8579  
+Communication	:	I2C  
+Notes: 			Create and save a light script or use 18 preprogrammed scripts  
+Datasheet: 		http://thingm.com/fileadmin/thingm/downloads/BlinkM_datasheet.pdf  
+Helpful Link:		http://thingm.com//products/blinkm/  
 	
 
-Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A)  
+**Option 4a: Non-addressable RGB LEDs  (Common Anode,  FD-5WSRGB-A) ** 
 
-Voltage:		1.9-3.4 V
-Amperage: 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current
-Cost:  			$12.50 for 25 LEDs 
-Communication	:	PWM
-Notes: 			Non-addressable, have to light up all at the same time and the same color
-			Would require a pin and resistor for each LED leg			
-Datasheet:		https://www.adafruit.com/datasheets/FD-5WSRGB-A.pdf
-  
-Helpful Links:	
-	http://www.instructables.com/id/Demystifying-4-pin-RGB-LEDS-Radio-Shack-276-0028/?ALLSTEPS
-	https://learn.adafruit.com/rgb-led-strips
-	https://learn.adafruit.com/all-about-leds
-	https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=1.243914572.859611763.1453842146
-	
-Option 4b: W/Use of an LED Driver (TLC5947):  
-Voltage:		3-5 V logic, 5 V Supply
-Cost:  			$14.95 https://www.adafruit.com/products/1429
-Communication	:	SPI
-Notes: 			8 Different RGB PWM channels 
-Datasheet:		http://www.ti.com/lit/ds/symlink/tlc5947.pdf
+Voltage:		1.9-3.4 V  
+Amperage: 		20 mA per RGB LED, 30 LEDs can pull up 0.6 Amps of current  
+Cost:  			$12.50 for 25 LEDs   
+Communication	:	PWM  
+Notes: 			Non-addressable, have to light up all at the same time and the same color  
+			Would require a pin and resistor for each LED leg	  		
+Datasheet:		https://www.adafruit.com/datasheets/FD-5WSRGB-A.pdf  
+    
+Helpful Links:	  
+	http://www.instructables.com/id/Demystifying-4-pin-RGB-LEDS-Radio-Shack-276-0028/?ALLSTEPS  
+	https://learn.adafruit.com/rgb-led-strips  
+	https://learn.adafruit.com/all-about-leds  
+	https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=1.243914572.859611763.1453842146  
+  	
+**Option 4b: W/Use of an LED Driver (TLC5947): **   
+Voltage:		3-5 V logic, 5 V Supply  
+Cost:  			$14.95 https://www.adafruit.com/products/1429  
+Communication	:	SPI  
+Notes: 			8 Different RGB PWM channels   
+Datasheet:		http://www.ti.com/lit/ds/symlink/tlc5947.pdf  
 
-Optional Addition of Fiber Optic Filament:  
-Cost: 			End Glow:	$2.75/100 ft. of .5 mm
-					$9.95/100 ft. of 1 mm
-					$18.95/100 ft. of 2mm 
-			Side Glow:	$0.99/ft. of 2mm 
-http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE
+**Optional Addition of Fiber Optic Filament: **   
+Cost: 			End Glow:	$2.75/100 ft. of .5 mm  
+					$9.95/100 ft. of 1 mm  
+					$18.95/100 ft. of 2mm   
+			Side Glow:	$0.99/ft. of 2mm   
+http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/182026570735?hash=item2a61a10bef:g:RSMAAMXQdGJRy3vE  
   
-3-d Printed Example of Snap-on Fiber Holder	http://www.thingiverse.com/thing:690190
-Helpful link:	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/
+3-d Printed Example of Snap-on Fiber Holder	http://www.thingiverse.com/thing:690190  
+Helpful link:	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/  
 
   
-##Display Screen and Driver
+##Display Screen and Driver  
 
  
 
@@ -146,29 +146,29 @@ My second choice is a larger TFT screen. The size and driver makes it a more exp
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/DisplayCompare.JPG)
 
  
-****Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket  
+**Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket  **
 
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/2.8TFT.JPG)
              
 
 
-Voltage:		3-5 V 
-Amperage: 		230 mA
-Dimensions:		43.2 X 57.6 mm X 7.9 mm
-Pixels:			240 X 320
-Weight:			40 g (1.4 oz.)
-Cost:  			$29.95 https://www.adafruit.com/products/1770
-			UPDATE: As of 02/23, this product is out of stock. A similar product is available that adds a 				capacitive touch screen at $39.95 https://www.adafruit.com/products/2090
-Communication	:	SPI 
-Notes: 			MicroSD socket
-			172k RAM Buffering
-			Adafruit Resources
-Datasheet: 		https://www.adafruit.com/datasheets/MI0283QT-11%20V1.1.PDF
-			https://www.adafruit.com/datasheets/ILI9341.pdf
-Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscreen-breakout-v2
-			https://github.com/adafruit/Adafruit_ILI9341
-			https://en.wikipedia.org/wiki/Thin-film-transistor_liquid-crystal_display
+Voltage:		3-5 V   
+Amperage: 		230 mA  
+Dimensions:		43.2 X 57.6 mm X 7.9 mm  
+Pixels:			240 X 320  
+Weight:			40 g (1.4 oz.)  
+Cost:  			$29.95 https://www.adafruit.com/products/1770  
+UPDATE: As of 02/23, this product is out of stock. A similar product is available that adds a 				capacitive touch screen at $39.95 https://www.adafruit.com/products/2090  
+Communication	:	SPI   
+Notes: 			MicroSD socket  
+			172k RAM Buffering  
+			Adafruit Resources   
+Datasheet: 		https://www.adafruit.com/datasheets/MI0283QT-11%20V1.1.PDF  
+			https://www.adafruit.com/datasheets/ILI9341.pdf  
+Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscreen-breakout-v2  
+			https://github.com/adafruit/Adafruit_ILI9341  
+			https://en.wikipedia.org/wiki/Thin-film-transistor_liquid-crystal_display  
 
 
 
@@ -188,43 +188,45 @@ Helpful Links:		https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscree
 
            
 
-Voltage:		3.3 V
-Amperage:		150 mA		
-Dimensions:		110 X 67 mm
-Pixels:			800 X 400
-Weight:			61g (2.2 oz.)
-Cost:  			$29.95 Display https://www.adafruit.com/products/1680
-			$34.95 Driver https://www.adafruit.com/products/1590
-Communication	:	SPI
-Notes: 			768k RAM buffer
-			Adafruit Resources
-Datasheet: 		https://www.adafruit.com/datasheets/KD50G21-40NT-A1.pdf
-			https://www.adafruit.com/datasheets/RA8875_DS_V19_Eng.pdf
-			https://www.adafruit.com/datasheets/ra8875%20app%20note.pdf
-Helpful Links:		http://microchip.wikidot.com/harmony:plib-spi        https://github.com/adafruit/Adafruit_RA8875
-https://forums.adafruit.com/viewtopic.php?f=22&t=53779         https://forums.adafruit.com/viewtopic.php?f=19&t=48494
+Voltage:		3.3 V  
+Amperage:		150 mA	  	
+Dimensions:		110 X 67 mm  
+Pixels:			800 X 400  
+Weight:			61g (2.2 oz.)  
+Cost:  			$29.95 Display https://www.adafruit.com/products/1680  
+			$34.95 Driver https://www.adafruit.com/products/1590  
+Communication	:	SPI  
+Notes: 			768k RAM buffer  
+			Adafruit Resources  
+Datasheet: 		https://www.adafruit.com/datasheets/KD50G21-40NT-A1.pdf  
+			https://www.adafruit.com/datasheets/RA8875_DS_V19_Eng.pdf  
+			https://www.adafruit.com/datasheets/ra8875%20app%20note.pdf  
+Helpful Links:		http://microchip.wikidot.com/harmony:plib-spi          
+https://github.com/adafruit/Adafruit_RA8875  
+https://forums.adafruit.com/viewtopic.php?f=22&t=53779     
+https://forums.adafruit.com/viewtopic.php?f=19&t=48494  
 
-****Option 3: 7-Segment Display w/I2C Break Out Board (HT16K33 driver)
+**Option 3: 7-Segment Display w/I2C Break Out Board (HT16K33 driver)**
        
-Voltage:		5 V
-Amperage:		102 mA		
-Dimensions:		27 X 50 mm
-Height: 	0.56”
-Weight:			14 g (.5 oz.)
-Cost:  			$11.95
-Communication	:	400 KHz I2C
-Notes: 			Limited Display
-			Available I2C addresses: 0x70-0x77
-Datasheet: 		https://www.adafruit.com/datasheets/812datasheet.pdf
-			https://www.adafruit.com/datasheets/ht16K33v110.pdf
-Helpful Links:		https://learn.adafruit.com/adafruit-led-backpack/
+Voltage:		5 V  
+Amperage:		102 mA	  	
+Dimensions:		27 X 50 mm  
+Height: 	0.56”  
+Weight:			14 g (.5 oz.)  
+Cost:  			$11.95  
+Communication	:	400 KHz I2C  
+Notes: 			Limited Display  
+			Available I2C addresses: 0x70-0x77  
+Datasheet: 		https://www.adafruit.com/datasheets/812datasheet.pdf  
+			https://www.adafruit.com/datasheets/ht16K33v110.pdf  
+Helpful Links:		https://learn.adafruit.com/adafruit-led-backpack/  
 
 
 
  
 ##Logic
 
-****SPI Flow Chart
+**SPI Flow Chart**  
 	
   ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/SPI.FLow.JPG)     
 
@@ -232,60 +234,60 @@ Helpful Links:		https://learn.adafruit.com/adafruit-led-backpack/
 
      
 
- 1. Initialize SPI- set data and clock pins to output, begin clock 
+ 1. Initialize SPI- set data and clock pins to output, begin clock   
 	
 
 		    
                         
 
 2. The Dotstar LEDs have a specific protocol that is listed on the following page. Each of the display screens utilize libraries with high level commands that allow quick and easy image setting without having to address each individual pixel.
-
-
-
-
-
-
-3. Terminate SPI- stop clock, set data and clock pins to input
-
-
-
-
-
-
-Functions available to the MCU:
-
-•	addHit function that will require the number(1,2,3 or 4) of the hit and the hit type which will display a specific LED response and add the hit to the  LCD screen 
-•	damage function that will respond to a 4hit (or one that is not reflected in time) to reflect the damage to the player
-•	updateCounter function that will update the counter display  (dependent on the needs of the MCU loop)
-•	removeHit function that will require the number(s) of the hit to be removed and the type of reflection
-•	stopLED function will turn off only the LEDs. This is necessary because the LEDs are continually driven by the PWM on their drivers
-•	powerOn function to initialize the LEDs and LCD screen
-•	death function to respond when the player is out of lives
-•	reset  function to zero out the stack of hits 
   
-****Dotstar SPI
+
+
+
+
+
+3. Terminate SPI- stop clock, set data and clock pins to input  
+
+
+
+
+
+
+**Functions available to the MCU:  **
+
+•	addHit function that will require the number(1,2,3 or 4) of the hit and the hit type which will display a specific LED response and add the hit to the  LCD screen   
+•	damage function that will respond to a 4hit (or one that is not reflected in time) to reflect the damage to the player  
+•	updateCounter function that will update the counter display  (dependent on the needs of the MCU loop)  
+•	removeHit function that will require the number(s) of the hit to be removed and the type of reflection  
+•	stopLED function will turn off only the LEDs. This is necessary because the LEDs are continually driven by the PWM on their drivers  
+•	powerOn function to initialize the LEDs and LCD screen  
+•	death function to respond when the player is out of lives  
+•	reset  function to zero out the stack of hits   
+  
+**Dotstar SPI**
 
 ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotstarProtocol.JPG)
 
-Global bit: 5-bit brightness setting. 10000 (16/31) is half the original PWM settings/ half the driving current.
-Source: Dotstar Data Sheet: https://www.adafruit.com/datasheets/APA102.pdf
+Global bit: 5-bit brightness setting. 10000 (16/31) is half the original PWM settings/ half the driving current.  
+Source: Dotstar Data Sheet: https://www.adafruit.com/datasheets/APA102.pdf  
 
-****Neopixel Protocol
+**Neopixel Protocol**  
 
-![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeopixelProtocol.JPG )
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeopixelProtocol.JPG )  
 
-Note: The data of D1 is send by MCU, and D2, D3, D4 through pixel internal reshaping amplification to transmit. 
+Note: The data of D1 is send by MCU, and D2, D3, D4 through pixel internal reshaping amplification to transmit.   
 
-Composition of 24 bit data: 
+Composition of 24 bit data:   
 G7	G6	G5	G4	G3	G2	G1	G0	R7	R6	R5	R4	R3	R2	R1	R0	B7	B6	B5	B4	B3	B2	B1	B0
 
-Follow the order of GRB to send data and the high bit sent at first.
-Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf
+Follow the order of GRB to send data and the high bit sent at first.  
+Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf  
 
-Light Reactions
+**Light Reactions**  
 
  
-Damage: 
+Damage:  
 •	Damage: Red
 •	Fire: Red/Orange
 •	Water: Blue
