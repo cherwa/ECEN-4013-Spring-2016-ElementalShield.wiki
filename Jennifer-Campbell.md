@@ -243,7 +243,7 @@ https://forums.adafruit.com/viewtopic.php?f=19&t=48494
 
 
 
-**Functions available to the MCU:  **
+**Functions available to the MCU:**
 
 •	addHit function that will require the number(1,2,3 or 4) of the hit and the hit type which will display a specific LED response and add the hit to the  LCD screen   
 •	damage function that will respond to a 4hit (or one that is not reflected in time) to reflect the damage to the player  
