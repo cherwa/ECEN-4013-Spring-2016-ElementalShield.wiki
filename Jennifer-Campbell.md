@@ -35,18 +35,7 @@ The LEDs I found to be most ideal for the shield project are the Dotstar RGB LED
 
 Several alternatives were considered for the LED display. Neopixels are another Adafruit product and have even more resources available. They are only slightly cheaper than Dotstars and are more timing-sensitive. The one-pin protocol is more error prone than the SPI of Dotstars because it requires a very specific clock frequency. When we were hoping to use only the I2C communication protocol, the blinkM’s were one of the few I2C RGB drivers I could find. They are too expensive for the project, however, at $12.95 per LED. Using nonaddressable regular RGB LEDs would result in a less extravagant display.
 
-Option	1.	Dotstar LEDs	2.	Neo Pixels	3.	Blink M	4.	RGB LEDs 
-W/ Driver
-
-Cost	$19.95/30 LEDS	$16.95/30 LEDs	$12.95 each	$12.95/25 LEDs
-$14.95 Driver(8 LEDs)
-
-Communication
-Protocol	“Soft” SPI	1-wire NRZ	400 kHz I2C	SPI
-
-Voltage/Current	5 V/1.8 A	5 V/1.8 A	3.6 V/ 60mA each	3-5 V/160 mA (8 LEDs)
-
-Refresh Rate	19.2 kHz	400 Hz	5 V/102mA	----
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/LEDcompare.JPG)
   
 
 Option 1: “Dotstar” LEDS (APA102C) 
@@ -143,27 +132,16 @@ http://www.ebay.com/itm/100-FT-OF-5-MM-END-GLOW-FIBER-OPTIC-LIGHTING-FILAMENT-/1
 Helpful link:	http://www.instructables.com/id/How-to-attach-fiber-optic-filament-to-an-LED/
 
   
-Display Screen and Driver
+##Display Screen and Driver
 
  
 
 When choosing a display, I was at first looking for those using the I2C protocol to use less pins. Options 3 and 4 were my first choices until I considered the shipping time it would take to receive them from China. The primary choice for the display screen is now the 2.8” TFT LCD screen with breakout board. A smaller screen meets all of the necessary display requirements, is less expensive, and weighs less. The SPI protocol it uses to communicate with the MCU only uses one more pin than the I2C would have and will be familiar after also using SPI for the LED display. Again, Adafruit has many reference materials and libraries for their product.
 
 My second choice is a larger TFT screen. The size and driver makes it a more expensive option, but could result in a fancier, larger display. My only worry is that a data sheet is available for the IC, but not for the driver board as a whole. 
-Option	1.	2.8” TFT Breakout Board	2.	5” TFT w/ Driver	3.	4 Digit 7-Segment
-Cost	$29.95	$64.90	$11.95
-Communication Protocol	4-wire SPI	3-wire SPI	400 kHz I2C
-Fanciness	
 
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/DisplayCompare.JPG)
 
-
-RAM	172k	768k	128 bits
-Availability of References	
-
-
-
-Voltage/Current	3-5 V/230 mA	3.3 V/150 mA	5 V/102mA
-Dimensions	43.2 X 57.6 mm	110 X 67 mm	27 X 50 mm
  
 Option 1: 2.8" TFT LCD with Touchscreen Breakout Board w/MicroSD Socket
 
