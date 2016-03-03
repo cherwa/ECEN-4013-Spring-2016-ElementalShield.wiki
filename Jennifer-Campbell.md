@@ -2,7 +2,7 @@
 
 
 
-  Block Diagram
+##Block Diagram
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/CBlock.JPG)
 
