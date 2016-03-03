@@ -19,7 +19,7 @@
    
 ##Programming Languages  
 **Primary Approach: C Programming (Mainly Utilized)**  
-Research:  
+*Research:*  
 •	C is a high-level language, but can handle low level activities.  
 •	C language utilizes pointers instead of objects.  
 •	Would allow each individual section of logic to manipulate the registers in the Microcontroller.  
@@ -29,7 +29,7 @@ Research:
 •	Easier to read, maintain, and organize than Assembly.  
 
 **Secondary Approach: Assembly Programming (Utilized When Necessary)**  
-Research:  
+*Research:*  
 •	Some low-level tasks are better implemented in assembly, or can only be implemented in assembly language.  
 •	More useful for time-critical or real-time processes.  
   
@@ -49,7 +49,7 @@ http://learn.mikroe.com/ebooks/piccprogramming/
 **Primary Approach: Interrupt Oriented Approach (with a little poll)**  
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Flow1.png) 
   
-Research:  
+*Research:*  
 •	The CPU is always considered “free” whenever it is not servicing any interrupts.  
 •	If and when an external device (i.e. Motion Switch) is ready and needs to be addressed, it informs the CPU by sending an interrupt signal.  
 •	The CPU halts its current task execution, and saves the current context by pushing all temporary variables (program counter) into stack.  
@@ -57,7 +57,7 @@ Research:
 •	After the ISR is complete, all temporary variables relevant to the original task execution are pulled out of the stack. This is referred to as Constructing Context.  
 •	The CPU is then “free” to continue whatever process it was originally executing.  
   
-PIC18F26K22 Considerations:    
+*PIC18F26K22 Considerations:*    
 For every Interrupt, there is a fixed memory location that holds the address of the Interrupt Service Routine (ISR) associated with it. When an interrupt occurs, the CPU jumps to this address. In our PIC18, we have two vectors associated with interrupts; high priority and low priority.  
 •	High Priority Interrupt Vector (0008h)  
 •	Low Priority Interrupt Vector (0018h)  
@@ -80,17 +80,17 @@ Interrupt Sources generally have three bits to control their operation:
  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/hu.flow2.png)
   
-Research:   
+*Research:*   
 •	Host (Control Logic) repeatedly monitors devices continuously, looking for a service request flag.  
 •	Whenever it sees a request, it serves the device and then keeps polling.  
 •	The CPU is always “busy” with polling.  
   
 When polling, the microcontroller essentially “accesses” the device and asks for the information it needs for processing. When Polling, any external devices are not considered independent systems. This is due to only the microcontroller being entitled to obtain access to the information it needs.  
   
-Substantiation:  
+##Substantiation:  
 When making the decision for which approach to approve, the following considerations were taken into account.  
 
-Interrupt Oriented:The normal execution of the control logic is interrupted when an event occurs  
+**Interrupt Oriented:**The normal execution of the control logic is interrupted when an event occurs  
 Pros:  
 o	The processor resources are only used when necessary.  
 o	Allows for prioritizing of different logic blocks.  
@@ -98,7 +98,7 @@ o	User can enable the required interrupts at a given point in program flow.
 Cons:  
 o	Program execution is interrupted in a non-deterministic manner.  
 
-Polling Oriented: Continuously polls for a change of value in IO.  
+**Polling Oriented:** Continuously polls for a change of value in IO.  
 Cons:   
 o	If the value of the IO did not change, then the poll was unnecessary.  
 o	Very High CPU usage.  
