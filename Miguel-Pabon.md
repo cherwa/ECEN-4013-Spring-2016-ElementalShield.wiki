@@ -55,16 +55,16 @@ Electronics will draw a maximum approx. to 4000mA at 5V
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable.JPG)  
 
-Primary Choice:	
+**Primary Choice:**  	
 •	Trustfire 26650   
 
-Secondary Choice:  
+**Secondary Choice:**  
 •	FocusPro 18650  
 
-Third Choice:  
+**Third Choice:**  
 •	Sunnice 18650  
  
-[Table 1]
+[Table 1]  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable2.png)  
 
 **Summary:**  
@@ -100,7 +100,7 @@ Packaging:
 **Datasheet:**  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable3.JPG)
 
-**Primary Choice:**
+**Primary Choice:**  
 •	LT8613  
   
 **Secondary Choice:**  
