@@ -57,6 +57,7 @@ Electronics will draw a maximum approx. to 4000mA at 5V
 
 **Primary Choice:**  	
 •	Trustfire 26650   
+•	Datasheet [1] 
 
 **Secondary Choice:**  
 •	FocusPro 18650  
@@ -75,7 +76,7 @@ Electronics will draw a maximum approx. to 4000mA at 5V
 •	Li-ion will give us sufficient mAh of running time for the shield components   
 
 
-Packaging:
+**Packaging:**
 
 ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.BatteryCase.png)
 
@@ -86,7 +87,7 @@ Packaging:
   
 **Primary Choice:**  
 •	Smarth charger 1.2A  
-•	Datasheet  
+•	Datasheet[2]  
 
 **Secondary Choice:**  
 •	Smart charger 0.7A  
@@ -101,7 +102,8 @@ Packaging:
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable3.JPG)
 
 **Primary Choice:**  
-•	LT8613  
+•	LT8613 
+•	Datasheet[3] 
   
 **Secondary Choice:**  
 •	LT3724  
@@ -145,7 +147,7 @@ Packaging:
 •	Circuitry is more complex, usually requiring inductor, diode, multiple resistors and filter caps.  
 
 
-Circuit:
+**Circuit:**
 
 ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerScehmatic2.png)  
   
