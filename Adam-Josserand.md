@@ -7,14 +7,14 @@
 General:
 				MICROCONTROLLER BASELINE REQUIREMENTS
 
-![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/J.Table1.JPG)
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/J.Table1.JPG)  
 **Note: In addition, it’s desired to have a minimal number of pins with a PDIP package for decreased final product board space and breadboard application prior to prototyping.  
   
 When looking for a PIC microcontroller, a PIC that meets these requirements and is in the PIC18 family is desired. Team 4 Arcane Testudo has some familiarity with the PIC18 family. The following picture represents minimum connections and is applicable to every MCU within the PIC18F family.  
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/Minimum.Connections.png)  
   
-**Option A: PIC18F26K22-E/P PDIP package**
+**Option A: PIC18F26K22-E/P PDIP package**  
 •	Cost: $2.85
 •	Internal clock 16MHz up to 64MHz
 •	Two external clock modes up to 64MHz
@@ -23,7 +23,7 @@ When looking for a PIC microcontroller, a PIC that meets these requirements and 
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/J.Pic.png)
 
-**Option B: PIC18F46K2-E/P  PDIP package**
+**Option B: PIC18F46K2-E/P  PDIP package**  
 •	Cost: $3.48
 •	Internal clock 16MHz up to 64MHz
 •	Two external clock modes up to 64MHz
