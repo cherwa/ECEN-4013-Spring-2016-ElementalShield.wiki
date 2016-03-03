@@ -106,7 +106,7 @@ o	The Reaction time of the system depends on the number of IOs.
   
 An Interrupt oriented approach was selected over a polling oriented approach. The polling oriented approach results in a much higher CPU usage as polls continuously run for each system. This drives up power consumption due to the CPU cycles wasted without any change to IO. Since the Arcane Testudo will be battery operated and contain many different systems, power consumption should always be a consideration. The reaction time of the shield is also affected negatively compared to an Interrupt oriented approach, where programs only execute when they are necessary.  
 
-#Program Memory Map and Stack for PIC18(L)F2XK22 
+###Program Memory Map and Stack for PIC18(L)F2XK22 
  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Pic.png) 
   
