@@ -2,11 +2,12 @@
 
 ##Block Diagram
  
-
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.block.JPG)
 
 **Project Requirements:**  
 •	Control loop must run continuously until acted upon by another logic block.   
 •	Flow must be maintained between separate logic blocks.  
+  
 *Preliminary Considerations:*  
 •	CPU cycles and the power consumption associated with them.  
 •	Which methods are best suited for handling which I/O operations.  
@@ -107,7 +108,8 @@ An Interrupt oriented approach was selected over a polling oriented approach. Th
 
 **Program Memory Map and Stack for PIC18(L)F2XK22**  
  
- 
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Pic.png) 
+  
 Data Sources   
 http://www.foxytronics.com/learn/microcontrollers/pic18/pic18-interrupts   
 http://extremeelectronics.co.in/microchip-pic-tutorials/introduction-to-pic-interrupts-and-their-handling-in-c/ 
