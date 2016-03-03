@@ -1,4 +1,4 @@
-[](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Title.JPG)  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Title.JPG)  
 
 ##Block Diagram
  
@@ -8,7 +8,7 @@
 •	Control loop must run continuously until acted upon by another logic block.   
 •	Flow must be maintained between separate logic blocks.  
   
-*Preliminary Considerations:*  
+**Preliminary Considerations:**  
 •	CPU cycles and the power consumption associated with them.  
 •	Which methods are best suited for handling which I/O operations.  
 •	What programming language will be used in conjunction with MPLAB.  
@@ -33,7 +33,7 @@ Research:
 •	Some low-level tasks are better implemented in assembly, or can only be implemented in assembly language.  
 •	More useful for time-critical or real-time processes.  
   
-##Data Sources
+**Data Sources**  
 https://en.wikibooks.org/wiki/Embedded_Systems/Mixed_C_and_Assembly_Programming 
 https://docs.google.com/presentation/d/15aafv1wNq1YWRbNaOUKQrMHsCOc4lkhq8rAZMSfQX5U/edit?pref=2&pli=1#slide=id.i22 
 http://www.personal.rdg.ac.uk/~stsgrimb/teaching/programming_pic_microcontrollers.pdf 
@@ -46,11 +46,9 @@ http://learn.mikroe.com/ebooks/piccprogramming/
  
 ##Control Logic Handling
 
-**Primary Approach: Interrupt Oriented Approach (with a little poll)**
-
-
-
- 
+**Primary Approach: Interrupt Oriented Approach (with a little poll)**  
+ ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Flow1.png) 
+  
 Research:  
 •	The CPU is always considered “free” whenever it is not servicing any interrupts.  
 •	If and when an external device (i.e. Motion Switch) is ready and needs to be addressed, it informs the CPU by sending an interrupt signal.  
@@ -59,7 +57,7 @@ Research:
 •	After the ISR is complete, all temporary variables relevant to the original task execution are pulled out of the stack. This is referred to as Constructing Context.  
 •	The CPU is then “free” to continue whatever process it was originally executing.  
   
-**PIC18F26K22 Considerations:**  
+PIC18F26K22 Considerations:    
 For every Interrupt, there is a fixed memory location that holds the address of the Interrupt Service Routine (ISR) associated with it. When an interrupt occurs, the CPU jumps to this address. In our PIC18, we have two vectors associated with interrupts; high priority and low priority.  
 •	High Priority Interrupt Vector (0008h)  
 •	Low Priority Interrupt Vector (0018h)  
@@ -80,6 +78,8 @@ Interrupt Sources generally have three bits to control their operation:
   
 **Alternative Approach: Polling Oriented Approach (Rejected)**  
  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/hu.flow2.png)
+  
 Research:   
 •	Host (Control Logic) repeatedly monitors devices continuously, looking for a service request flag.  
 •	Whenever it sees a request, it serves the device and then keeps polling.  
@@ -106,7 +106,7 @@ o	The Reaction time of the system depends on the number of IOs.
   
 An Interrupt oriented approach was selected over a polling oriented approach. The polling oriented approach results in a much higher CPU usage as polls continuously run for each system. This drives up power consumption due to the CPU cycles wasted without any change to IO. Since the Arcane Testudo will be battery operated and contain many different systems, power consumption should always be a consideration. The reaction time of the shield is also affected negatively compared to an Interrupt oriented approach, where programs only execute when they are necessary.  
 
-**Program Memory Map and Stack for PIC18(L)F2XK22**  
+##Program Memory Map and Stack for PIC18(L)F2XK22 
  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/HustedResearch/Hu.Pic.png) 
   
