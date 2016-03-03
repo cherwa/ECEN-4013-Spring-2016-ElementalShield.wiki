@@ -30,3 +30,10 @@ The MAGE 2 protocol uses a 38 kHz carrier frequency for sending the IR data. The
 ##Schematic  
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/A.Schematic.png)
  
+##Comparison Charts  
+  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/A.Table1.JPG)
+
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/A.Table2.JPG)
+
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/A.Table3.JPG)
