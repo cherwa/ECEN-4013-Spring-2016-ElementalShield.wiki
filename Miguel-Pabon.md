@@ -131,9 +131,9 @@ Electronics will draw a maximum approx. to 4000mA at 5V
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable4.JPG)  
   
-**Primary Choice:**
-•	LTC3115-1
-•	Datasheet[4]
+**Primary Choice:**  
+•	LTC3115-1  
+•	Datasheet[4]  
 
 **Secondary Choice:**
 
