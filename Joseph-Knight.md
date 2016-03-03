@@ -1,3 +1,40 @@
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.Title.JPG)  
+
+##Bluetooth
+
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.BTBlock.JPG)  
+
+
+Block Details:  
+
+Connect to the Bluetooth system. Receive initial MIRP 2.0 packets to begin. Receive logic from the PIC microcontroller. Update the Mage 2.0 system.    
+  
+**Flow Chart**
+
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.BTFlow.JPG)
+  
+**Inputs and outputs**
+
+All inputs and outputs are Mirp 2.o packets to the mage system and to the pic microcontroller.
+
+**Part Comparison**
+							
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.Table1.JPG)															
+  
+Note: The HC-05 will need a level shifter IC to communicate with the PIC microcontroller. The HC-05 can only receive I/O at up to 3.6V but 3.3V is recommended. The second level shifter is cheaper but it’s coming from China. 								
+								
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.Table1.JPG) 
+
+
+**DATA SOURCES/ DATA SHEETS**
+
+http://microcontrollerslab.com/bluetooth-module-interfacing-pic-microcontrollers/  
+https://vshamu.wordpress.com/tag/uart-bluetooth-module-interfacing-with-microcontroller/  
+http://www.microchip.com/ParamChartSearch/Chart.aspx?branchID=12094  
+http://www.mouser.com/new/microchip/rovingnetworks-RN41-RN42-Bluetooth/  
+
+##Haptic Feedback
+		
 Block Details: 
 
 The PIC controls the logic and plays Haptic alert when appropriate. Alerts are at initialization, any Hit/spell received, Magic Attack, and death/End game. 
@@ -104,91 +141,6 @@ Website	http://www.digikey.com/product-detail/en/seeed-technology-ltd/316040001/
 
 
 
-Block Details: 
-
-Connect to the Bluetooth system. Receive initial MIRP 2.0 packets to begin. Receive logic from the PIC microcontroller. Update the Mage 2.0 system.  
-Section 1: Flow Chart/code (PRIMARY)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-
-
-
-
-                                                                     Yes
-
-
-                                                                                               
-                                                                              No
-
-
-
-
-
-
-
-
-
-Section 3: Inputs and outputs
-
-All inputs and outputs are Mirp 2.o packets to the mage system and to the pic microcontroller
-
-Section 4: YOUR SUMMARY 
-							
-								
-Name	Class	Support	Data Rate	I/O Voltage	Radio	Supply Voltage	Price
-HC-05	2	UART,SPP	3Mbps	1.8-3.6V	2.4 GHz	3.3V	$4.00 
-RN-42HCI-I/RM	2	UART,HCI	3Mbps	0.2 - 5V	2.4 GHz	3.0-3.6 V	$16.99 
-								
-								
-								
-Note: The HC-05 will need a level shifter IC to communicate with the PIC microcontroller. The HC-05 can only receive I/O at up to 3.6V but 3.3V is recommended. The second level shifter is cheaper but it’s coming from China. 								
-								
-
-	Name	Range	Frequency	Max Input	Price
-1	74LVC245	1.5V - 3.6V	10MHz	5.5 V	$1.50 
-2	 Bi-directional Logic Level Converter Module	3.3V to 5V	?	5V	$0.99 
-
-
-
-
-
-
-
-
-
-
-
-
-SECTION 5: DATA SOURCES/ DATA SHEETS
-
-Type of datasource		Using in Protoype?
-Website	http://microcontrollerslab.com/bluetooth-module-interfacing-pic-microcontrollers/	Yes / No
-Website	https://vshamu.wordpress.com/tag/uart-bluetooth-module-interfacing-with-microcontroller/	Yes / No
-DataSheets	http://www.microchip.com/ParamChartSearch/Chart.aspx?branchID=12094	Yes / No
-Part	http://www.mouser.com/new/microchip/rovingnetworks-RN41-RN42-Bluetooth/	Yes / No
-website	http://www.mouser.com/new/microchip/rovingnetworks-RN41-RN42-Bluetooth/	Yes / No
-		Yes / No
-		
 
 Block Details: 
 
