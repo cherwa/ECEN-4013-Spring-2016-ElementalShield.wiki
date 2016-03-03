@@ -29,8 +29,8 @@ Component Box And Placement on Shield
 
 **Data Sources**
 
-[FIG.1] "List Of Top Roman Shields Scutum Images." Top Roman Shields Scutum Images for Pinterest. N.p., n.d. Web. 14 Feb. 2016.
-[FIG.2] "Work Concept Collection." Pinterest. N.p., n.d. Web. 14 Feb. 2016.
+[FIG.1] "List Of Top Roman Shields Scutum Images." Top Roman Shields Scutum Images for Pinterest. N.p., n.d. Web. 14 Feb. 2016.  
+[FIG.2] "Work Concept Collection." Pinterest. N.p., n.d. Web. 14 Feb. 2016.  
 
   
   
