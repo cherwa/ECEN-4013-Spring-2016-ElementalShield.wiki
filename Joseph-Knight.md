@@ -26,7 +26,7 @@ Note: The HC-05 will need a level shifter IC to communicate with the PIC microco
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/K.Table1.JPG) 
 
 
-**DATA SOURCES/ DATA SHEETS**
+**Data Sources/ Data Sheets**
 
 http://microcontrollerslab.com/bluetooth-module-interfacing-pic-microcontrollers/  
 https://vshamu.wordpress.com/tag/uart-bluetooth-module-interfacing-with-microcontroller/  
