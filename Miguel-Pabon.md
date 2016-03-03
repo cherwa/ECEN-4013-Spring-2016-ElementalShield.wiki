@@ -121,107 +121,71 @@ Packaging:
   
 ###Voltage Regulator 3V
 
-Requirements:
-•	Must be able to provide constant 3V and approx. 1000mAh of current
-•	Must be a buck-boost regulator
+**Requirements:**  
+•	Must be able to provide constant 3V and approx. 1000mAh of current  
+•	Must be a buck-boost regulator  
 
+**Datasheet:**  
 
-
-Datasheet:
-Buck-Boost 	LTC3115-1	TPS63060
-Vin	2.7-40V	2.5-12V
-Vout	2.7V-40V	2.5-8V
-Max. Current	2A	2A
-Price	$7.18	$5.72
-
-
-Primary Choice:
-
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable4.JPG)  
+  
+**Primary Choice:**
 •	LTC3115-1
 •	Datasheet[4]
 
-Secondary Choice:
+**Secondary Choice:**
 
 •	TPS63060
 
 
-Summary:
+**Summary:**  
 
-•	Non-linear regulators have the function advantages of stepping up (boost), stepping down (buck).
-•	Buck-boost regulators have higher efficiency. They waste less heat thank linear regulators.
-•	Circuitry is more complex, usually requiring inductor, diode, multiple resistors and filter caps.
+•	Non-linear regulators have the function advantages of stepping up (boost), stepping down (buck).  
+•	Buck-boost regulators have higher efficiency. They waste less heat thank linear regulators.  
+•	Circuitry is more complex, usually requiring inductor, diode, multiple resistors and filter caps.  
 
 
 Circuit:
 
- 
+![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerScehmatic2.png)  
+  
+###Voltage Battery Meter:
 
+**Requirements:**  
+•	Must be low power consumption  
+•	Must be able to show and visually warn about battery level  
+  
+**Datasheet:**  
 
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable5.JPG)  
+  
+**Primary Choice:**  
+•	LM324DT   
+•	Datasheet [4]  
 
+**Secondary Choice:**    
+•	LM339  
 
-
-
-
-
-
-
-
-
-
-
-5. Voltage Battery Meter:
-
-Requirements:
-•	Must be low power consumption
-•	Must be able to show and visually warn about battery level
-Datasheet:
-	LM324DT	LM339
-Vin	3V-30V	max. 36V
-Vout	max. 30V	max. 36V
-Output current per channel 	40mA	50mA
-Price	$0.46	$0.62
-
-Primary Choice:
-•	LM324DT
-•	Datasheet [4]
-
-Secondary Choice:
-•	LM339
-
-Summary:
+**Summary:**  
 
 •	We learned about the comparator circuit on our methods class.
 •	Because of the job required to perform, the comparator circuit is the best option.
 
+**Circuit:**  
 
-
-
-
-
-
-
-
-
-Circuit:
-
- 
-
-•	The Zener diode is the voltage reference
-•	R1-R7 set the various fixed voltage levels
-•	R2 and R8 work as voltage divider to reduce battery voltage by any factor desired
-
-
-
-
-
-
-DATA SOURCES
-
-[1] "2 Pcs Trustfire 26650 3.7v 5000mah Lithium Li-ion Rechargeable Battery." - Basic Handheld Flashlights. N.p., n.d. Web. 21 Feb. 2016.
-[2] "LM350T/NOPB Texas Instruments | Mouser." Mouser Electronics. N.p., n.d. Web. 21 Feb. 2016. 
-[3] "LT8613 - 42V, 6A Synchronous Step-Down Regulator with Current Sense and 3μA Quiescent Current." - Linear Technology. N.p., n.d. Web. 21 Feb. 2016. 
-[4] "LM324DT STMicroelectronics | Mouser." Mouser Electronics. N.p., n.d. Web. 13 Feb. 2016.
-[Table 1] "BatterySpace.com/AA Portable Power Corp. Tel: 510-525-2328." BatterySpace.com/AA Portable Power Corp. Tel: 510-525-2328. N.p., n.d. Web. 22 Feb. 2016.
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerScehmatic3.png)  
+  
+•	The Zener diode is the voltage reference  
+•	R1-R7 set the various fixed voltage levels  
+•	R2 and R8 work as voltage divider to reduce battery voltage by any factor desired  
+  
+**Data Sources**  
+  
+[1] "2 Pcs Trustfire 26650 3.7v 5000mah Lithium Li-ion Rechargeable Battery." - Basic Handheld Flashlights. N.p., n.d. Web. 21 Feb. 2016.  
+[2] "LM350T/NOPB Texas Instruments | Mouser." Mouser Electronics. N.p., n.d. Web. 21 Feb. 2016.   
+[3] "LT8613 - 42V, 6A Synchronous Step-Down Regulator with Current Sense and 3μA Quiescent Current." - Linear Technology. N.p., n.d. Web. 21 Feb. 2016.   
+[4] "LM324DT STMicroelectronics | Mouser." Mouser Electronics. N.p., n.d. Web. 13 Feb. 2016.  
+[Table 1] "BatterySpace.com/AA Portable Power Corp. Tel: 510-525-2328." BatterySpace.com/AA Portable Power Corp. Tel: 510-525-2328. N.p., n.d. Web. 22 Feb. 2016.  
 
 
 
