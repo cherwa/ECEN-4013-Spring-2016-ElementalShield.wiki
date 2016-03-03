@@ -8,7 +8,8 @@
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/A.Circuit.JPG)  
 
 ##IR Protocol  
-The MAGE 2 protocol uses a 38 kHz carrier frequency for sending the IR data. The duty cycle is 25%. Receive 180 degrees. Transmit 35 feet and 90 degrees. 
+The MAGE 2 protocol uses a 38 kHz carrier frequency for sending the IR data. The duty cycle is 25%. Receive 180 degrees. Transmit 35 feet and 90 degrees.   
+
 **Specifications:**						
 • Wavelength:		940-950nm  				
 • Optical Power:		≥ 1mW/m²	  			
