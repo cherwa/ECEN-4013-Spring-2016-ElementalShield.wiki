@@ -1,68 +1,43 @@
-Requirements: 
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Title.JPG)
 
-•	Being a shield it should reasonably resemble an arm mounted shield. 
-•	Should be light weight (easily carried on one arm) and durable in design. 
-•	Should be usable by both left and right handed users. 
-•	Dimensions: should not exceed 2 square feet in area and 1.5 inches in thickness.
+##Packaging
 
-
-PRIMARY choice:
-
-            
-                   SCUTUM SHIELD [FIG.1]
-
-•	The shield will be made using wood with 1 1/2” thickness
-
-
-
+**Requirements:**   
   
-      Component Box						Box placement on shield
+•	Being a shield it should reasonably resemble an arm mounted shield.   
+•	Should be light weight (easily carried on one arm) and durable in design.   
+•	Should be usable by both left and right handed users.   
+•	Dimensions: should not exceed 2 square feet in area and 1.5 inches in thickness.  
 
 
-
+**Primary Choice:**
+  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Shield.JPG)        
+                   SCUTUM SHIELD [FIG.1]  
+  
+•	The shield will be made using wood with 1 1/2” thickness  
 •	The box will be 3D printed
 
+Component Box And Placement on Shield  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Component.JPG)![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Shield3D.JPG)
+  
+  
+**Secondary choice:**
 
+ ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Shield2.JPG)  
+         SPARTAN SHIELD[FIG.2]
 
-
-
-
-
-
-
-
-
-
-secondary choice:
-
- 
-SPARTAN SHIELD[FIG.2]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-DATA SOURCES
+**Data Sources**
 
 [FIG.1] "List Of Top Roman Shields Scutum Images." Top Roman Shields Scutum Images for Pinterest. N.p., n.d. Web. 14 Feb. 2016.
 [FIG.2] "Work Concept Collection." Pinterest. N.p., n.d. Web. 14 Feb. 2016.
 
+  
+  
+##Power  
 
 
-
-Block Details: 
+**Block Details:** 
 
 
  
