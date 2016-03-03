@@ -1,6 +1,6 @@
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.Title.JPG)
 
-##Packaging
+#Packaging
 
 **Requirements:**   
   
@@ -34,142 +34,92 @@ Component Box And Placement on Shield
 
   
   
-##Power  
+#Power  
 
 
 **Block Details:** 
 
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerBlock.png)
+  
+**Project requirements:**  
+•	The shield must be internally powered   
+•	The device must be rechargeable easily   
+•	The power supply should be able to power the entire unit through at least 2 hours of game play  
 
- 
+###Battery Pack
 
+**Requirements:**
+Electronics will draw a maximum approx. to 4000mA at 5V
 
+**Datasheet:**
 
-
-Project requirements: 
-•	The shield must be internally powered 
-•	The device must be rechargeable easily 
-•	The power supply should be able to power the entire unit through at least 2 hours of game play
-
-
-
-
-
-
-
-
-
-1. Battery Pack
-
-Requirements:
-
-•	Electronics will draw a maximum approx. to 4000mA at 5V
-
-Datasheet:
-	Trustfire 26650	FocusPro 18650
-mAh	5000	6000
-Chemistry	Li-ion	Li-ion
-Voltage	3.7V	4.2V
-Max. Constant Discharge	10A	15A
-Price	$9.25 x 2 = 18.50	$9.85 x 2 = 19.70
-
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable.JPG)  
 
 Primary Choice:	
-•	Trustfire 26650
-•	Datasheet [1]
+•	Trustfire 26650   
 
-Secondary Choice:
-•	FocusPro 18650
+Secondary Choice:  
+•	FocusPro 18650  
 
-Third Choice:
-•	Sunnice 18650
+Third Choice:  
+•	Sunnice 18650  
  
 [Table 1]
-Summary:
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable2.png)  
 
-•	Li-ion has high energy density
-•	Li-ion has relatively low self-discharge. The self-discharge is less than half that of nickel-based batteries
-•	Li-ion is cheaper than LiPo. Has less cost-to-energy ratio than LiPo
-•	Li-ion will give us sufficient mAh of running time for the shield components
+**Summary:**  
+
+•	Li-ion has high energy density  
+•	Li-ion has relatively low self-discharge. The self-discharge is less than half that of nickel-based batteries  
+•	Li-ion is cheaper than LiPo. Has less cost-to-energy ratio than LiPo  
+•	Li-ion will give us sufficient mAh of running time for the shield components   
 
 
 Packaging:
 
+![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.BatteryCase.png)
+
+###Charger  
+  
+**Requirements:**  
+•	Must be able to provide constant 8.4V and 0.7C current  
+  
+**Primary Choice:**  
+•	Smarth charger 1.2A  
+•	Datasheet  
+
+**Secondary Choice:**  
+•	Smart charger 0.7A  
+
+###Voltage Regulator 5V  
+
+**Requirements:**  
+•	Must be able to provide constant 5V and approx. 4000mAh of current  
+•	Must be a buck-boost regulator  
+  
+**Datasheet:**  
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerTable3.JPG)
+
+**Primary Choice:**
+•	LT8613  
+  
+**Secondary Choice:**  
+•	LT3724  
+
+**Third Choice:**  
+•	LT1573  
  
+**Summary:**  
+  
+•	Non-linear regulators have the function advantages of stepping up (boost), stepping down (buck).  
+•	Buck-boost regulators have higher efficiency. They waste less heat thank linear regulators.  
+•	Circuitry is more complex, usually requiring inductor, diode, multiple resistors and filter caps.  
 
-2. CHARGER
-
-Requirements:
-•	Must be able to provide constant 8.4V and 0.7C current
-
-Primary Choice:
-
-•	Smarth charger 1.2A
-•	Datasheet
-
-Secondary Choice:
-
-•	Smart charger 0.7A
-
-
-
-3. Voltage Regulator 5V
-
-Requirements:
-•	Must be able to provide constant 5V and approx. 4000mAh of current
-•	Must be a buck-boost regulator
-Datasheet:
-Buck-Boost DC/DC	LT8613	LT3724
-Vin	3.4-42V	4-60V
-Vout	1V-41V	1.2-36V
-Max. Current	6A	5A
-Price	$7.43	$8.49
-
-
-
-
-Primary Choice:
-
-•	LT8613
-•	Datasheet[3]
-
-Secondary Choice:
-
-•	LT3724
-
-Thirth Choice:
-
-•	LT1573
-
-
-Summary:
-
-•	Non-linear regulators have the function advantages of stepping up (boost), stepping down (buck).
-•	Buck-boost regulators have higher efficiency. They waste less heat thank linear regulators.
-•	Circuitry is more complex, usually requiring inductor, diode, multiple resistors and filter caps.
-
-
-
-
-
-
-
-
-Circuit:
+**Circuit:**
  
-
-
-
-
-
-
-
-
-
-
-
-
-
-4. Voltage Regulator 3V
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/P.PowerSchematic.png)  
+  
+###Voltage Regulator 3V
 
 Requirements:
 •	Must be able to provide constant 3V and approx. 1000mAh of current
