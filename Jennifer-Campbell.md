@@ -43,7 +43,7 @@ PIC registers are for example only and 74AHCT125 is only necessary if operating 
      
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
                              
-
+                                                                                Sources: [1],[2]
 *Voltage:*		5 V supply and logic  
 *Amperage:*		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
 *Cost:* 		$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237, $4.50 for 10 individual LEDs (+$4.95/10 optional PCBs)   
@@ -297,8 +297,12 @@ Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf
 •	Heal: Blue/White  
 •	Wind : Yellow/White  
 •	Light: Rainbow  
- 
-  
+
+Sources 
+[1]: https://www.adafruit.com/datasheets/APA102.pdf
+[2]: http://ww1.microchip.com/downloads/en/DeviceDoc/41412F.pdf
+[3]:
+
 
 Helpful Links
 http://www.circuitvalley.com/2011/08/microchip-spi-basics-tutorial-for-pic18.html
