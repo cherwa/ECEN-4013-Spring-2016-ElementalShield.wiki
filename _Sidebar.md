@@ -22,7 +22,7 @@ Team Members:
 [Raymond Anderson](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Anderson-Prototyping)    
 [Adam Josserand](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Josserand-Prototyping)         
 [Miguel Pabon](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Pabon-Prototyping)    
-[Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Joseph-Knight) 
+[Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Knight-Prototyping) 
 
 #Integration 1
 
