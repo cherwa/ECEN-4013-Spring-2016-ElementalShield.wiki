@@ -8,4 +8,4 @@ shield can take multiple attacks at once and reflect them back, as well as recei
 transferring them to the user of the device. If it receives multiple elemental attacks in a short time it can
 use them to charge the shield for a devastating blast devoid of any elements but sure to destroy its foes.
 
-![](https://cloud.githubusercontent.com/assets/9794251/13125068/629d1e50-d589-11e5-93fd-6fe2f1498baf.jpg)
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/BLOCK%20DIAGRAM_3.jpg)
