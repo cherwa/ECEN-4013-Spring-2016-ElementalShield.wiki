@@ -43,7 +43,8 @@ PIC registers are for example only and 74AHCT125 is only necessary if operating 
      
  ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotStar.JPG)     
                              
-                                                                                Sources: [1],[2]
+Sources: [1],[2]
+
 *Voltage:*		5 V supply and logic  
 *Amperage:*		60 mA per RGB LED, 30 LEDs can pull up to 1.8 Amps of current  
 *Cost:* 		$19.95 for 30 LED strip/meter https://www.adafruit.com/products/2237, $4.50 for 10 individual LEDs (+$4.95/10 optional PCBs)   
@@ -63,7 +64,7 @@ PIC registers are for example only and 74AHCT125 is only necessary if operating 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/NeoPixels.JPG)
 
                                  
-
+Sources: [2],[3]
       
                                              
 *Voltage:*		5 -7 V  
@@ -144,7 +145,7 @@ My second choice is a larger TFT screen. The size and driver makes it a more exp
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/2.8TFT.JPG)
              
-
+Sources: [2],[4]
 
 *Voltage:*		3-5 V   
 *Amperage:* 		230 mA  
@@ -177,7 +178,7 @@ My second choice is a larger TFT screen. The size and driver makes it a more exp
 
 
 
-           
+Sources: [2],[5],[6]           
 
 *Voltage:*		3.3 V  
 *Amperage:*		150 mA	  	
@@ -301,7 +302,10 @@ Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf
 Sources 
 [1]: https://www.adafruit.com/datasheets/APA102.pdf
 [2]: http://ww1.microchip.com/downloads/en/DeviceDoc/41412F.pdf
-[3]:
+[3]: https://www.adafruit.com/datasheets/WS2812.pdf
+[4]: https://www.adafruit.com/products/1770
+[5]: https://www.adafruit.com/products/1680
+[6]: https://www.adafruit.com/products/1590 
 
 
 Helpful Links
