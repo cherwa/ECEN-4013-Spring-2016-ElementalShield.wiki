@@ -18,7 +18,7 @@ Team Members:
 
 #Prototyping
 [Jennifer Campbell](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Campbell-Prototyping)    
-[Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Stuart-Husted)     
+[Stuart Husted](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Husted-Prototyping)     
 [Raymond Anderson](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Raymond-Anderson)    
 [Adam Josserand](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Adam-Josserand)     
 [Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Joseph-Knight)     
