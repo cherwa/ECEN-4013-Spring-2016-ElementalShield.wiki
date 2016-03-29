@@ -1,0 +1,79 @@
+Analog dB block diagram
+
+
+
+
+
+
+
+
+
+
+IR LED block diagram
+
+
+
+
+
+
+
+
+
+
+IR receive block diagram 
+
+Analog dB flow									IR transmit flow
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+IR receiver flow
+
+IR transmit and receive schematic
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Analog dB schematic
+
+
+
+
+
+
+
+
+
+
