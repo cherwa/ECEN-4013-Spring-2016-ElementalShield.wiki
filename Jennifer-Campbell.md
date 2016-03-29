@@ -308,7 +308,8 @@ Source: [3]
 [6]: https://www.adafruit.com/products/1590 
 
 
-Helpful Links
+Helpful Links  
+
 http://www.circuitvalley.com/2011/08/microchip-spi-basics-tutorial-for-pic18.html
 https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
 https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi
