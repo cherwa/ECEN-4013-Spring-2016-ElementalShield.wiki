@@ -260,7 +260,7 @@ https://forums.adafruit.com/viewtopic.php?f=19&t=48494
 ![]( https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/Campbell/DotstarProtocol.JPG)
 
 Global bit: 5-bit brightness setting. 10000 (16/31) is half the original PWM settings/ half the driving current.  
-Source: Dotstar Data Sheet: https://www.adafruit.com/datasheets/APA102.pdf  
+Source: [1] 
 
 **Neopixel Protocol**  
 
@@ -272,7 +272,7 @@ Note: The data of D1 is send by MCU, and D2, D3, D4 through pixel internal resha
 G7	G6	G5	G4	G3	G2	G1	G0	R7	R6	R5	R4	R3	R2	R1	R0	B7	B6	B5	B4	B3	B2	B1	B0
 
 Follow the order of GRB to send data and the high bit sent at first.  
-Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf  
+Source: [3] 
 
 **Light Reactions**  
 
@@ -299,7 +299,7 @@ Source: Neopixel Data Sheet https://www.adafruit.com/datasheets/WS2812.pdf
 •	Wind : Yellow/White  
 •	Light: Rainbow  
 
-Sources 
+
 [1]: https://www.adafruit.com/datasheets/APA102.pdf
 [2]: http://ww1.microchip.com/downloads/en/DeviceDoc/41412F.pdf
 [3]: https://www.adafruit.com/datasheets/WS2812.pdf
