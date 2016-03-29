@@ -1,4 +1,4 @@
-https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/JenProto/title.JPG
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/JenProto/title.JPG)
 
 
 Block Diagram
