@@ -23,7 +23,7 @@ void main(void)
 This is the main program. Pins are allocated to output or input accordingly, and the interrupts are enabled and ready to receive when their systems send them a signal. This program will loop until an interrupt is received.
  
 
-Section 2: 	Software/hardware inputs
+###Section 2: 	Software/hardware inputs
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/StuartProto/sec2.JPG)
 
