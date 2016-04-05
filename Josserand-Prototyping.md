@@ -1,3 +1,6 @@
+##
+
+
 ## Toggle System
 
 ###Section 1
@@ -35,7 +38,7 @@ Output Waveform
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/AdamProto/togglelogSec2.JPG)
 
-###Section 3
+###Section 3- Functions
 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/AdamProto/togglelogSec3.JPG)
 
