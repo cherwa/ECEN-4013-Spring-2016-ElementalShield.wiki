@@ -1,4 +1,4 @@
-##[Home](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki)
+[Integration 1](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration-1)##[Home](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki)
 
 #Documentation
 
@@ -24,6 +24,6 @@ Team Members:
 [Miguel Pabon](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Pabon-Prototyping)    
 [Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Knight-Prototyping) 
 
-#Integration 1
+[#Integration 1](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration 1) 
 
 #Integration 2
