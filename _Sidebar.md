@@ -25,5 +25,5 @@ Team Members:
 [Joseph Knight](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Knight-Prototyping) 
 
 #Integration
-[Integration 1](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration 1) 
-[Integration 2](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration 1)
+[Integration 1](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration 1)   
+[Integration 2](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/wiki/Integration 2)
