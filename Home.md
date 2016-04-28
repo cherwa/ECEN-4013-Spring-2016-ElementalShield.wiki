@@ -1,8 +1,6 @@
 
 ![](https://cloud.githubusercontent.com/assets/9794251/13242718/7b32cff4-d9bd-11e5-989d-01d699c44481.jpg)
 
-(iframe width="560" height="315" src="https://www.youtube.com/embed/nL6mE11u69Y" frameborder="0" allowfullscreen></iframe) 
-
 In the MAGE environment a good offense is a good defense. The elemental shield has the ability to
 absorb magical attacks for a short period and release the energy back at the opponent. The shield also
 holds the ability to change magical attacks into healing energy to aid allies in battle. This iteration of the
