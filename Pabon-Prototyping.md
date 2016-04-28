@@ -84,7 +84,7 @@
 •	To make sure the battery monitor was behaving correctly, an input voltage was ramped from 12 volts down to 8 volts to test the cutoff voltage of each LED.
 •	The cutoff voltages for each LED were slightly different than calculated. This could be due to error in the value of the resistors.
 
-![](ECEN-4013-Spring-2016-ElementalShield/MiguelProto/blob/master/Prototyping%20Pictures/Voltage_indicator_test_data.PNG)
+![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/MiguelProto/Prototyping%20Pictures/Voltage_indicator_test_data.PNG)
 
 ##Shield’s Packaging 
 ![](https://github.com/cherwa/ECEN-4013-Spring-2016-ElementalShield/blob/master/MiguelProto/Prototyping%20Pictures/Packaging_front.jpg)     
